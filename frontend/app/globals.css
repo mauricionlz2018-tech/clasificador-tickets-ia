@@ -1,0 +1,100 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-fg: var(--sidebar-fg);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-sidebar-hover: var(--sidebar-hover);
+  --color-header-bg: var(--header-bg);
+  --color-priority-p1: var(--priority-p1);
+  --color-priority-p2: var(--priority-p2);
+  --color-priority-p3: var(--priority-p3);
+  --color-priority-p4: var(--priority-p4);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --font-sans: 'Inter', 'Inter Fallback', ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --background: #F1F5F9;
+  --foreground: #0F172A;
+  --card: #FFFFFF;
+  --card-foreground: #0F172A;
+  --border: #E2E8F0;
+  --input: #E2E8F0;
+  --ring: #1E3A5F;
+  --muted: #F8FAFC;
+  --muted-foreground: #64748B;
+  --primary: #1E3A5F;
+  --primary-foreground: #FFFFFF;
+  --sidebar-bg: #1E3A5F;
+  --sidebar-fg: #FFFFFF;
+  --sidebar-active: #2C5282;
+  --sidebar-hover: #2A4A7F;
+  --header-bg: #FFFFFF;
+  --priority-p1: #DC2626;
+  --priority-p2: #F59E0B;
+  --priority-p3: #EAB308;
+  --priority-p4: #6B7280;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s ease-out forwards;
+}
+
+.animate-fade-in-up-delay-1 {
+  animation: fadeInUp 0.35s ease-out 0.05s both;
+}
+.animate-fade-in-up-delay-2 {
+  animation: fadeInUp 0.35s ease-out 0.1s both;
+}
+.animate-fade-in-up-delay-3 {
+  animation: fadeInUp 0.35s ease-out 0.15s both;
+}
+.animate-fade-in-up-delay-4 {
+  animation: fadeInUp 0.35s ease-out 0.2s both;
+}
+.animate-fade-in-up-delay-5 {
+  animation: fadeInUp 0.35s ease-out 0.25s both;
+}
+.animate-fade-in-up-delay-6 {
+  animation: fadeInUp 0.35s ease-out 0.3s both;
+}

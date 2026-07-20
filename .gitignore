@@ -1,0 +1,12 @@
+# Backend (Python)
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Por si acaso, cubre cualquier venv o env en cualquier nivel
+venv/
+.env
+.env.local
+__pycache__/
+*.pyc
