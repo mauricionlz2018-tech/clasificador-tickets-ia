@@ -1,6 +1,3 @@
--- Base de datos: tickets_ia
--- Guarda cada ticket clasificado, para historial/auditoría
-
 CREATE TABLE IF NOT EXISTS tickets_clasificados (
     id SERIAL PRIMARY KEY,
     texto_ticket TEXT NOT NULL,
