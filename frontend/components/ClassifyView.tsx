@@ -105,14 +105,14 @@ export default function ClassifyView() {
                 ;(e.currentTarget as HTMLButtonElement).style.backgroundColor = 'var(--primary)'
               }
             }}
-            aria-label="Clasificar ticket con IA"
+            aria-label="Clasificar ticket"
           >
             {loading ? (
               <Loader2 className="w-4 h-4 animate-spin" />
             ) : (
               <Sparkles className="w-4 h-4" />
             )}
-            {loading ? 'Analizando...' : 'Clasificar con IA'}
+            {loading ? 'Procesando...' : 'Clasificar ticket'}
           </button>
         </div>
       </section>
@@ -132,10 +132,8 @@ export default function ClassifyView() {
             <Loader2 className="w-6 h-6 animate-spin" style={{ color: 'var(--primary)' }} />
           </div>
           <div className="text-center">
-            <p className="text-sm font-semibold text-foreground">Analizando ticket...</p>
-            <p className="text-xs text-muted-foreground mt-1">
-              La IA esta procesando y clasificando el contenido
-            </p>
+            <p className="text-sm font-semibold text-foreground">Procesando ticket...</p>
+            <p className="text-xs text-muted-foreground mt-1">El sistema esta procesando y clasificando el contenido</p>
           </div>
         </div>
       )}

@@ -22,14 +22,14 @@ const navItems = [
 
 export default function Sidebar({ activeView, onNavigate }: SidebarProps) {
   return (
-    <aside className="w-64 flex-shrink-0 flex flex-col h-full" style={{ backgroundColor: 'var(--sidebar-bg)' }}>
+    <aside className="w-64 shrink-0 flex flex-col h-full" style={{ backgroundColor: 'var(--sidebar-bg)' }}>
       {/* Logo / Brand */}
       <div className="flex items-center gap-3 px-6 py-5 border-b border-white/10">
-        <div className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center flex-shrink-0">
+        <div className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center shrink-0">
           <ClipboardList className="w-4 h-4 text-white" />
         </div>
         <div>
-          <p className="text-white font-semibold text-sm leading-tight">Soporte IA</p>
+          <p className="text-white font-semibold text-sm leading-tight">Soporte</p>
           <p className="text-white/50 text-xs">Mesa de Ayuda</p>
         </div>
       </div>
@@ -53,7 +53,7 @@ export default function Sidebar({ activeView, onNavigate }: SidebarProps) {
               }`}
               aria-current={isActive ? 'page' : undefined}
             >
-              <Icon className="w-4 h-4 flex-shrink-0" />
+              <Icon className="w-4 h-4 shrink-0" />
               {item.label}
             </button>
           )

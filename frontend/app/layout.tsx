@@ -6,8 +6,8 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Clasificador de Tickets de Soporte con IA',
-  description: 'Dashboard para clasificar tickets de soporte usando inteligencia artificial.',
+  title: 'Clasificador de Tickets de Soporte',
+  description: 'Dashboard para clasificar tickets de soporte.',
 }
 
 export const viewport: Viewport = {
