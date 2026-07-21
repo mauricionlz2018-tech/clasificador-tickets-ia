@@ -73,7 +73,7 @@ pnpm dev
 ```
 Abre `http://localhost:3000`.
 
-## Obtener tu API key gratis de Gemini
+## ¿Cómo obtener tu API key gratis de Gemini?
 
 1. Entra a https://aistudio.google.com/app/apikey
 2. Clic en "Create API key"
@@ -116,10 +116,3 @@ Resultado de la IA:
   clasificados por día
 - Permitir subir un CSV con varios tickets a la vez
 - Agregar autenticación básica si se despliega en producción
-
-## Stack relacionado
-
-Este proyecto reutiliza el mismo patrón de arquitectura (FastAPI + Gemini +
-Next.js) que [conciliador-bancario-ia](../conciliador-bancario-ia),
-demostrando un enfoque reutilizable para automatizar procesos con IA, no
-solo una demo aislada.
