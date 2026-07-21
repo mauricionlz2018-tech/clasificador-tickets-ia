@@ -106,6 +106,10 @@ Resultado de la IA:
   y tiene margen de tiempo, asignándose a Soporte Remoto para su resolución
   a distancia."
 
+## Demo en video
+
+[![Demo del Clasificador de Tickets](https://img.youtube.com/vi/al_CUic0TVI/0.jpg)](https://youtu.be/al_CUic0TVI)
+
 ## Próximos pasos / ideas de mejora
 
 - Guardar historial real en PostgreSQL y mostrar un dashboard de tickets
